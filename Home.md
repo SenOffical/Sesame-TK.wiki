@@ -1,1 +1,3 @@
-Welcome to the Sesame-TK wiki!
+## 😊欢迎使用芝麻粒
+
+### 新手必读 [Q&A](Q&A)
