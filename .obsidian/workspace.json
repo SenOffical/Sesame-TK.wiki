@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "无Root.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "无Root"
+              "title": "Home"
             }
           },
           {
@@ -108,7 +108,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "无Root.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "无Root 的反向链接列表"
+              "title": "Home 的反向链接列表"
             }
           },
           {
@@ -127,12 +127,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "无Root.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "无Root 的出链列表"
+              "title": "Home 的出链列表"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "无Root.md",
+                "file": "Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "无Root 的大纲"
+              "title": "Home 的大纲"
             }
           }
         ]
@@ -186,10 +186,10 @@
   },
   "active": "86acb2956e2374b9",
   "lastOpenFiles": [
-    "Home - 导航.md",
+    "无Root.md",
+    "Home.md",
     "Q&A.md",
     "开发指南.md",
-    "无Root.md",
     "Pasted image 20250610160703.png",
     "Pasted image 20250610160635.png",
     "Pasted image 20250610153648.png",
