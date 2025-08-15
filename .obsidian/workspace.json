@@ -11,14 +11,12 @@
             "id": "fd8ea2e7f718a7f0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
+                "file": "Pasted image 20250815114410.png"
               },
-              "icon": "lucide-file",
-              "title": "Home"
+              "icon": "lucide-image",
+              "title": "Pasted image 20250815114410"
             }
           }
         ]
@@ -170,23 +168,23 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "fd8ea2e7f718a7f0",
+  "active": "515746cd67f2ec93",
   "lastOpenFiles": [
+    "Home.md",
     "开发指南.md",
     "🐛问题反馈.md",
     "📱设备绑定.md",
     "src/log.mp4",
-    "src/Pasted image 20250815114410.png",
-    "src/Pasted image 20250815112744.png",
-    "src/Pasted image 20250815112310.png",
-    "src/Pasted image 20250815111244.png",
-    "src/Pasted image 20250815111150.png",
-    "src/Pasted image 20250815110957.png",
-    "src/Pasted image 20250815105204.png",
-    "src/Pasted image 20250815105005.png",
-    "src/Pasted image 20250815104839.png",
-    "src/Pasted image 20250815103628.png",
-    "Home.md",
+    "Pasted image 20250815114410.png",
+    "Pasted image 20250815112744.png",
+    "Pasted image 20250815112310.png",
+    "Pasted image 20250815111244.png",
+    "Pasted image 20250815111150.png",
+    "Pasted image 20250815110957.png",
+    "Pasted image 20250815105204.png",
+    "Pasted image 20250815105005.png",
+    "Pasted image 20250815104839.png",
+    "Pasted image 20250815103628.png",
     "Q&A.md",
     "无Root.md",
     "src/log收集.mp4",
