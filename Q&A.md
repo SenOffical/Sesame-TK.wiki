@@ -7,6 +7,6 @@ A: 如果你是`Aptch`用户
 
 请检查相关配置是否绕过了模块对应用的修改
 
-![Aptch](.\src\Aptch.png)
+![Aptch](./src/Aptch.png)
 
 B: 待补充..
